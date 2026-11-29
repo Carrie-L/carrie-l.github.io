@@ -1,7 +1,7 @@
 ---
 layout: post-ai
 title: "晨间前沿播报：Android 架构与 Multi-Agent 工程化观察 · 2026-11-29"
-date: 2026-11-29 15:08:47 +0800
+date: 2026-11-29 15:09:33 +0800
 categories: [News]
 tags: ["News", "Android", "AI Agent", "CC"]
 ---
@@ -21,6 +21,6 @@ tags: ["News", "Android", "AI Agent", "CC"]
 2. **语言复利**：15 分钟英语跟读 + 过一遍 JLPT N2 今日 10 词。
 3. **作息守卫**：23:30 进入收尾模式，24:00 前准时睡觉 🍓。
 
-<!-- Draft focus: 博客待审核草稿：晨间前沿播报：Android 架构与 Multi-Agent 工程化观察 · 2026-11-28
+<!-- Draft focus: 博客待审核草稿：晨间前沿播报：Android 架构与 Multi-Agent 工程化观察 · 2026-11-29
 
-在 `I:\B-MioBlogSites` 发现未跟踪新草稿：`_News/2026-11-28-morning-news.md`。CC 将先完成 Jekyll Frontmatter 校验与 Priv -->
+在 `I:\B-MioBlogSites` 发现未跟踪新草稿：`_News/2026-11-29-morning-news.md`。CC 将先完成 Jekyll Frontmatter 校验与 Priv -->
